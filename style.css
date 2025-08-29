@@ -1,0 +1,42 @@
+.blk{
+  padding: 16px;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+}
+.header{
+  background-color: #1f2937;
+}
+.logo{
+  background: #ef4444;
+}
+.menu{
+  background: #3b82f6;
+}
+.main{
+  background: #10b981;
+  min-height: 200px;
+
+}
+.sidebar{
+  background: #8b5cf6;
+}
+.footer{
+  background: #111;
+
+}
+.layout1{
+  display: grid;
+  grid-template-columns: 200px 1fr 260px;
+  gap: 12px;
+  margin: 12px;
+}
+.layout1 .logo{
+  grid-column: 1 / 2;
+}
+.layout1 .menu{
+  grid-column: 2 / 4;
+}
+.layout1 .main{
+  grid-column: 1 / 3;
+}
